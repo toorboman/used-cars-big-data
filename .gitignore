@@ -1,0 +1,10 @@
+# Данные и результаты выполнения
+data/*
+!data/.gitkeep
+graphs/
+report/
+# Локальное окружение и временные файлы
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
